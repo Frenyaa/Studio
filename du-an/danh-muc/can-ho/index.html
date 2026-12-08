@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="sjOZbfoOaAQHM2qbl8OEbS4Urm5aQJ0op394Tp3C">
+
+    <title>Dự án — STUDIO</title>
+    <meta name="description" content="STUDIO — Kiến Tạo Không Gian Đẹp">
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="preload" as="style" href="https://frenyaa.github.io/Studio/build/assets/app-6bGEv7zc.css" /><link rel="modulepreload" href="https://frenyaa.github.io/Studio/build/assets/app-CH1MEnGm.js" /><link rel="stylesheet" href="https://frenyaa.github.io/Studio/build/assets/app-6bGEv7zc.css" data-navigate-track="reload" /><script type="module" src="https://frenyaa.github.io/Studio/build/assets/app-CH1MEnGm.js" data-navigate-track="reload"></script></head>
+<body class="bg-ink text-cream font-sans antialiased selection:bg-accent selection:text-ink">
+
+    <header
+    x-data="{ home: false, scrolled: false, mobileOpen: false }"
+    x-init="scrolled = !home"
+    @scroll.window="if (home) scrolled = (window.pageYOffset > 60)"
+    :class="scrolled ? 'bg-ink backdrop-blur shadow-[0_1px_0_0_rgba(0,0,0,0.06)] text-cream' : 'bg-transparent text-white'"
+    class="fixed inset-x-0 top-0 z-50 transition-colors duration-500 ease-luxe"
+>
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-8 py-3 lg:px-16">
+        
+        <a href="https://frenyaa.github.io/Studio" class="font-brand text-2xl font-semibold tracking-luxe drop-shadow-md ml-1 lg:ml-2">
+                            <div class="bg-porcelain/95 h-20 w-20 lg:h-28 lg:w-28 rounded-full shadow-sm flex items-center justify-center border border-line/10">
+                    <img src="https://frenyaa.github.io/Studio/storage/settings/01KWK64DCJTJVXS8AJCWNX65HB.png" alt="STUDIO" class="h-16 w-16 lg:h-24 lg:w-24 object-contain rounded-full">
+                </div>
+                    </a>
+
+        
+        <ul class="hidden items-center gap-9 text-sm font-medium uppercase tracking-luxe lg:flex drop-shadow-md">
+            <li><a href="https://frenyaa.github.io/Studio" class="transition-colors duration-300 hover:text-accent">Trang chủ</a></li>
+
+            
+            <li class="group relative">
+                <a href="https://frenyaa.github.io/Studio/san-pham" class="flex items-center gap-1 transition-colors duration-300 hover:text-accent">
+                    Sản phẩm
+                    <svg class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                </a>
+                                    <div class="invisible absolute left-1/2 top-full z-50 w-56 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
+                        <ul class="border border-line bg-ink py-2 text-cream shadow-2xl">
+                                                            <li><a href="https://frenyaa.github.io/Studio/san-pham/danh-muc/sofa-ghe-ngoi/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Sofa &amp; Ghế Ngồi</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/san-pham/danh-muc/ban-ke/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Bàn &amp; Kệ</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/san-pham/danh-muc/giuong-phong-ngu/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Giường &amp; Phòng Ngủ</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/san-pham/danh-muc/den-trang-tri/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Đèn Trang Trí</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/san-pham/danh-muc/phu-kien-decor/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Phụ Kiện &amp; Decor</a></li>
+                                                    </ul>
+                    </div>
+                            </li>
+
+            
+            <li class="group relative">
+                <a href="https://frenyaa.github.io/Studio/du-an" class="flex items-center gap-1 transition-colors duration-300 hover:text-accent">
+                    Dự án
+                    <svg class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                </a>
+                                    <div class="invisible absolute left-1/2 top-full z-50 w-56 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
+                        <ul class="border border-line bg-ink py-2 text-cream shadow-2xl">
+                                                            <li><a href="https://frenyaa.github.io/Studio/du-an/danh-muc/can-ho/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Căn Hộ</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/du-an/danh-muc/biet-thu/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Biệt Thự</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/du-an/danh-muc/van-phong/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Văn Phòng</a></li>
+                                                            <li><a href="https://frenyaa.github.io/Studio/du-an/danh-muc/nha-pho/" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Nhà Phố</a></li>
+                                                    </ul>
+                    </div>
+                            </li>
+
+            
+            <li class="group relative">
+                <a href="https://frenyaa.github.io/Studio/ve-chung-toi" class="flex items-center gap-1 transition-colors duration-300 hover:text-accent">
+                    Về chúng tôi
+                    <svg class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                </a>
+                <div class="invisible absolute left-1/2 top-full z-50 w-56 -translate-x-1/2 pt-4 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
+                    <ul class="border border-line bg-ink py-2 text-cream shadow-2xl">
+                        <li><a href="https://frenyaa.github.io/Studio/ve-chung-toi#about" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Về Studio</a></li>
+                        <li><a href="https://frenyaa.github.io/Studio/ve-chung-toi#services" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Dịch vụ chúng tôi</a></li>
+                        <li><a href="https://frenyaa.github.io/Studio/ve-chung-toi#workflow" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Quy trình đặt hàng</a></li>
+                        <li><a href="https://frenyaa.github.io/Studio/ve-chung-toi#feedback" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Khách hàng nói về chúng tôi</a></li>
+                        <li><a href="https://frenyaa.github.io/Studio/ve-chung-toi#partners" class="block px-5 py-2.5 font-sans text-[11px] font-medium uppercase tracking-[0.14em] text-cream/70 transition-colors hover:bg-ink-soft hover:text-accent">Đối tác & thương hiệu</a></li>
+                    </ul>
+                </div>
+            </li>
+
+            <li><a href="https://frenyaa.github.io/Studio/lien-he" class="transition-colors duration-300 hover:text-accent">Liên hệ</a></li>
+        </ul>
+
+        
+        <button @click="mobileOpen = true" class="lg:hidden" aria-label="Mở menu">
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+            </svg>
+        </button>
+    </nav>
+
+    
+    <div
+        x-cloak
+        x-show="mobileOpen"
+        x-transition.opacity
+        style="background-color:#dcc9b0; z-index:100;"
+        class="fixed inset-0 h-screen w-screen overflow-y-auto text-ink lg:hidden"
+        >
+        <div class="flex items-center justify-between px-6 py-5">
+                            <img src="https://frenyaa.github.io/Studio/storage/settings/01KWK64DCJTJVXS8AJCWNX65HB.png" alt="STUDIO" class="h-8 w-auto">
+                        <button @click="mobileOpen = false" aria-label="Đóng menu">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" d="M6 18 18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+
+        <ul class="mt-6 flex flex-col items-center gap-6 pb-16 font-serif text-3xl">
+            <li><a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio">Trang chủ</a></li>
+
+            
+            <li class="flex flex-col items-center gap-2">
+                <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham">Sản phẩm</a>
+                                    <div class="flex max-w-xs flex-wrap justify-center gap-x-4 gap-y-1 font-sans text-xs uppercase tracking-luxe text-cream/50">
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham/danh-muc/sofa-ghe-ngoi/">Sofa &amp; Ghế Ngồi</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham/danh-muc/ban-ke/">Bàn &amp; Kệ</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham/danh-muc/giuong-phong-ngu/">Giường &amp; Phòng Ngủ</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham/danh-muc/den-trang-tri/">Đèn Trang Trí</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/san-pham/danh-muc/phu-kien-decor/">Phụ Kiện &amp; Decor</a>
+                                            </div>
+                            </li>
+
+            
+            <li class="flex flex-col items-center gap-2">
+                <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/du-an">Dự án</a>
+                                    <div class="flex max-w-xs flex-wrap justify-center gap-x-4 gap-y-1 font-sans text-xs uppercase tracking-luxe text-cream/50">
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/du-an/danh-muc/can-ho/">Căn Hộ</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/du-an/danh-muc/biet-thu/">Biệt Thự</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/du-an/danh-muc/van-phong/">Văn Phòng</a>
+                                                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/du-an/danh-muc/nha-pho/">Nhà Phố</a>
+                                            </div>
+                            </li>
+
+            
+            <li class="flex flex-col items-center gap-2">
+                <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi">Về chúng tôi</a>
+                <div class="flex max-w-xs flex-wrap justify-center gap-x-4 gap-y-1 font-sans text-xs uppercase tracking-luxe text-cream/50">
+                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi#about">Về Studio</a>
+                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi#services">Dịch vụ</a>
+                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi#workflow">Quy trình</a>
+                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi#feedback">Khách hàng</a>
+                    <a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/ve-chung-toi#partners">Đối tác</a>
+                </div>
+            </li>
+
+            <li><a @click="mobileOpen = false" class="hover:text-accent" href="https://frenyaa.github.io/Studio/lien-he">Liên hệ</a></li>
+        </ul>
+    </div>
+</header>
+
+    <main>
+            <section class="bg-ink pt-32 pb-20 lg:pt-40">
+        <div class="mx-auto max-w-7xl px-6 lg:px-10">
+            
+            <div class="mb-12 text-center">
+                <p class="text-xs font-medium uppercase tracking-luxe text-cream/70">Portfolio</p>
+                <h1 class="mt-4 font-serif text-4xl font-light tracking-wide lg:text-6xl">Toàn Bộ Dự Án</h1>
+            </div>
+
+            
+            <div class="mb-14 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs font-medium uppercase tracking-luxe">
+                <a href="https://frenyaa.github.io/Studio/du-an"
+                   class="border-b-2 pb-1 transition-colors border-transparent text-cream/70 hover:text-cream">
+                    Tất cả
+                </a>
+                                    <a href="https://frenyaa.github.io/Studio/du-an/danh-muc/can-ho/"
+                       class="border-b-2 pb-1 transition-colors border-ink text-cream">
+                        Căn Hộ
+                    </a>
+                                    <a href="https://frenyaa.github.io/Studio/du-an/danh-muc/biet-thu/"
+                       class="border-b-2 pb-1 transition-colors border-transparent text-cream/70 hover:text-cream">
+                        Biệt Thự
+                    </a>
+                                    <a href="https://frenyaa.github.io/Studio/du-an/danh-muc/van-phong/"
+                       class="border-b-2 pb-1 transition-colors border-transparent text-cream/70 hover:text-cream">
+                        Văn Phòng
+                    </a>
+                                    <a href="https://frenyaa.github.io/Studio/du-an/danh-muc/nha-pho/"
+                       class="border-b-2 pb-1 transition-colors border-transparent text-cream/70 hover:text-cream">
+                        Nhà Phố
+                    </a>
+                            </div>
+
+            
+                            <div class="flex flex-wrap justify-center gap-x-6 gap-y-12">
+                                            <a href="https://frenyaa.github.io/Studio/du-an/can-ho-sky-lakeview-tay-ho" class="group block w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-[400px] lg:max-w-none">
+                            <div class="relative overflow-hidden bg-ink rounded-sm">
+                                <div class="aspect-[4/3] w-full overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?w=1200&amp;q=85" alt="Căn Hộ Sky Lakeview — Tây Hồ" loading="lazy"
+                                         class="h-full w-full object-cover transition-transform duration-[1400ms] ease-luxe group-hover:scale-105">
+                                </div>
+                                <div class="absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/15"></div>
+                            </div>
+
+                            <div class="mt-5 flex items-baseline justify-between">
+                                <div>
+                                    <h3 class="font-serif text-2xl font-light text-cream">Căn Hộ Sky Lakeview — Tây Hồ</h3>
+                                                                            <p class="mt-1 text-xs uppercase tracking-luxe text-cream/70">Tây Hồ, Hà Nội</p>
+                                                                    </div>
+                                                                    <span class="text-[11px] uppercase tracking-luxe text-cream/70">Căn Hộ</span>
+                                                            </div>
+
+                                                            <p class="mt-3 border-t border-line pt-4 text-sm leading-relaxed text-cream/70 line-clamp-2 transition-colors duration-500 group-hover:border-cream/40">
+                                    Căn hộ 120m² phong cách Japandi, kết hợp tinh tế giữa tối giản Nhật và ấm áp Bắc Âu.
+                                </p>
+                                                    </a>
+                                            <a href="https://frenyaa.github.io/Studio/du-an/penthouse-vinhomes-landmark-qbinh-thanh" class="group block w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-[400px] lg:max-w-none">
+                            <div class="relative overflow-hidden bg-ink rounded-sm">
+                                <div class="aspect-[4/3] w-full overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=1200&amp;q=85" alt="Penthouse Vinhomes Landmark — Q.Bình Thạnh" loading="lazy"
+                                         class="h-full w-full object-cover transition-transform duration-[1400ms] ease-luxe group-hover:scale-105">
+                                </div>
+                                <div class="absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/15"></div>
+                            </div>
+
+                            <div class="mt-5 flex items-baseline justify-between">
+                                <div>
+                                    <h3 class="font-serif text-2xl font-light text-cream">Penthouse Vinhomes Landmark — Q.Bình Thạnh</h3>
+                                                                            <p class="mt-1 text-xs uppercase tracking-luxe text-cream/70">Quận Bình Thạnh, TP.HCM</p>
+                                                                    </div>
+                                                                    <span class="text-[11px] uppercase tracking-luxe text-cream/70">Căn Hộ</span>
+                                                            </div>
+
+                                                            <p class="mt-3 border-t border-line pt-4 text-sm leading-relaxed text-cream/70 line-clamp-2 transition-colors duration-500 group-hover:border-cream/40">
+                                    Penthouse 280m² tầng 45, thiết kế hiện đại cao cấp với tầm nhìn toàn cảnh sông Sài Gòn.
+                                </p>
+                                                    </a>
+                                            <a href="https://frenyaa.github.io/Studio/du-an/can-ho-studio-eco-cau-giay" class="group block w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] max-w-[400px] lg:max-w-none">
+                            <div class="relative overflow-hidden bg-ink rounded-sm">
+                                <div class="aspect-[4/3] w-full overflow-hidden">
+                                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200&amp;q=85" alt="Căn Hộ Studio Eco — Cầu Giấy" loading="lazy"
+                                         class="h-full w-full object-cover transition-transform duration-[1400ms] ease-luxe group-hover:scale-105">
+                                </div>
+                                <div class="absolute inset-0 bg-ink/0 transition-colors duration-500 group-hover:bg-ink/15"></div>
+                            </div>
+
+                            <div class="mt-5 flex items-baseline justify-between">
+                                <div>
+                                    <h3 class="font-serif text-2xl font-light text-cream">Căn Hộ Studio Eco — Cầu Giấy</h3>
+                                                                            <p class="mt-1 text-xs uppercase tracking-luxe text-cream/70">Cầu Giấy, Hà Nội</p>
+                                                                    </div>
+                                                                    <span class="text-[11px] uppercase tracking-luxe text-cream/70">Căn Hộ</span>
+                                                            </div>
+
+                                                            <p class="mt-3 border-t border-line pt-4 text-sm leading-relaxed text-cream/70 line-clamp-2 transition-colors duration-500 group-hover:border-cream/40">
+                                    Studio 45m² tối ưu không gian tối đa với nội thất đa năng và bảng màu trắng tinh tế.
+                                </p>
+                                                    </a>
+                                    </div>
+
+                <div class="mt-16">
+                    
+                </div>
+                    </div>
+    </section>
+    </main>
+
+    <footer class="border-t border-line bg-ink text-cream/80">
+    <div class="mx-auto max-w-7xl px-6 py-20 lg:px-10">
+        <div class="grid gap-12 lg:grid-cols-5">
+            
+            <div class="lg:col-span-2">
+                                    <div class="bg-porcelain/95 h-28 w-28 rounded-full shadow-sm inline-flex items-center justify-center border border-line/10">
+                        <img src="https://frenyaa.github.io/Studio/storage/settings/01KWK64DCJTJVXS8AJCWNX65HB.png" alt="STUDIO" class="h-24 w-24 object-contain rounded-full">
+                    </div>
+                                <p class="mt-6 max-w-sm text-sm leading-relaxed text-cream/60">Thiết kế &amp; thi công nội thất toàn diện theo phong cách tối giản sang trọng — kiến tạo không gian sống tinh tế, bền vững theo thời gian.</p>
+            </div>
+
+            
+            <div>
+                <h4 class="text-xs font-medium uppercase tracking-luxe text-cream">Liên hệ</h4>
+                <ul class="mt-6 space-y-3 text-sm text-cream/60">
+                    <li>Vũ Tông Phan, Thanh Xuân, Hà Nội</li>
+                    <li>Hotline: <a href="tel:0900000000" class="transition-colors hover:text-cream">0900 000 000</a></li>
+                    <li>Email: <a href="mailto:hello@studio.vn" class="transition-colors hover:text-cream">hello@studio.vn</a></li>
+                </ul>
+                
+                                    <div class="mt-8 overflow-hidden rounded-sm">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2011353.6285281098!2d105.62946925141762!3d10.06421494082649!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317529292e8d3dd1%3A0xf15f5aad773c112b!2zVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oLCBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1782308360488!5m2!1svi!2s"
+                            width="100%" height="200"
+                            style="border: 0;"
+                            allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </div>
+                            </div>
+
+            
+                            <div>
+                    <h4 class="text-xs font-medium uppercase tracking-luxe text-cream">Chính sách</h4>
+                    <ul class="mt-6 space-y-3 text-sm text-cream/60">
+                                                    <li><a href="https://frenyaa.github.io/Studio/trang/chinh-sach-bao-hanh" class="transition-colors hover:text-cream">Chính Sách Bảo Hành</a></li>
+                                                    <li><a href="https://frenyaa.github.io/Studio/trang/chinh-sach-doi-tra" class="transition-colors hover:text-cream">Chính Sách Đổi Trả</a></li>
+                                                    <li><a href="https://frenyaa.github.io/Studio/trang/chinh-sach-thanh-toan" class="transition-colors hover:text-cream">Chính Sách Thanh Toán</a></li>
+                                                    <li><a href="https://frenyaa.github.io/Studio/trang/chinh-sach-bao-mat" class="transition-colors hover:text-cream">Chính Sách Bảo Mật</a></li>
+                                            </ul>
+                </div>
+            
+            
+            <div>
+                <h4 class="text-xs font-medium uppercase tracking-luxe text-cream">Kết nối</h4>
+                <div class="mt-6 flex flex-wrap gap-4">
+                                                                    <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"
+                           class="flex h-10 w-10 items-center justify-center border border-cream/20 transition-colors hover:border-cream hover:text-cream">
+                                                            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                                    </a>
+                                                                    <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="Youtube"
+                           class="flex h-10 w-10 items-center justify-center border border-cream/20 transition-colors hover:border-cream hover:text-cream">
+                                                            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                                    </a>
+                                                                    <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="Tiktok"
+                           class="flex h-10 w-10 items-center justify-center border border-cream/20 transition-colors hover:border-cream hover:text-cream">
+                                                            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                                                    </a>
+                                                                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"
+                           class="flex h-10 w-10 items-center justify-center border border-cream/20 transition-colors hover:border-cream hover:text-cream">
+                                                            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                                                    </a>
+                                    </div>
+            </div>
+        </div>
+
+        <div class="mt-16 flex flex-col items-center justify-between gap-4 border-t border-cream/10 pt-8 text-xs text-cream/40 sm:flex-row">
+            <p>© 2026 STUDIO. All rights reserved.</p>
+            <p>Nội Thất Cao Cấp | Tối Giản &amp; Sang Trọng</p>
+        </div>
+    </div>
+</footer>
+
+
+    </body>
+</html>
